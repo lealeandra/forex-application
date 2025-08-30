@@ -1,0 +1,9 @@
+package com.exchange.forex_application.service.impl;
+
+public class InvalidAmountException extends Exception {
+
+	public InvalidAmountException(String string) {
+		// TODO Auto-generated constructor stub
+	}
+
+}
